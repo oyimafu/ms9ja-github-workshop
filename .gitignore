@@ -1,0 +1,40 @@
+# Secrets & credentials — NEVER commit these
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.cer
+credentials.json
+secrets.json
+config/local.*
+config/secrets.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Logs
+*.log
+logs/
